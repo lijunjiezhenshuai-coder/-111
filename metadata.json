@@ -1,0 +1,8 @@
+{
+  "name": "Zhaohui Auto-Video Editor",
+  "description": "A professional automatic video editing tool for Jiangsu Zhaohui Anti-corrosion Technology, featuring AI voiceover, automatic subtitles, and fixed branding overlays.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
